@@ -1,1 +1,3 @@
 # Log-Archive-Tool
+log-archive <log-directory>
+logs_archive_20240816_100648.tar.gz
